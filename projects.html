@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Proyectos — Energy Sapiens</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap / Iconos / AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="assets/logologo3.png">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white fixed-top shadow-sm" id="mainNav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logologo3.png" alt="Energy Sapiens Logo" height="54" class="logo-brain">
+        <img src="assets/logologo2.png" alt="Energy Sapiens Texto" class="logo-text">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navContent">
+      <ul class="navbar-nav align-items-center mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Proyectos</a></li>
+        <li class="nav-item ms-lg-3"><a href="contact.html" class="btn btn-green">Contacto</a></li>
+      </ul>
+    </div>
+    </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="subhero">
+    <div class="container text-center text-white">
+      <h1 data-aos="fade-up">Proyectos</h1>
+      <p class="lead mx-auto" data-aos="fade-up" data-aos-delay="100">
+        Soluciones integrales en energía, iluminación y eficiencia eléctrica.
+      </p>
+    </div>
+  </header>
+
+  <!-- GRID DE PROYECTOS -->
+  <section class="py-6">
+    <div class="container">
+      <div class="d-flex flex-wrap gap-2 mb-4 justify-content-center">
+        <button class="btn btn-outline-green active" data-filter="all">Todos</button>
+        <button class="btn btn-outline-green" data-filter="industrial">Industrial</button>
+        <button class="btn btn-outline-green" data-filter="comercial">Comercial</button>
+        <button class="btn btn-outline-green" data-filter="residencial">Residencial</button>
+      </div>
+
+      <div class="row g-4" id="gridProjects">
+        <!-- Cards -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="industrial" data-aos="fade-up">
+          <a class="project-card" href="project.html?id=1">
+            <img src="assets/proyectos/proyecto1.jpg" class="img-fluid" alt="Laboratorio de Tecnología">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Laboratorio de Tecnología</h3>
+              <span>Reconstrucción, cableado Cat6 y potencia redundante.</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="comercial" data-aos="fade-up" data-aos-delay="50">
+          <a class="project-card" href="project.html?id=2">
+            <img src="assets/proyectos/proyecto11.jpeg" class="img-fluid" alt="Shop Shell">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Shop Shell General Paz</h3>
+              <span>Proyecto luminotécnico y montaje de luminarias LED.</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="industrial" data-aos="fade-up" data-aos-delay="100">
+          <a class="project-card" href="project.html?id=3">
+            <img src="assets/proyectos/proyecto6.jpeg" class="img-fluid" alt="Sistema de Monitoreo Energético">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Sistema de Monitoreo Energético</h3>
+              <span>Diseño e instalación de sistema remoto de energía.</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="industrial" data-aos="fade-up" data-aos-delay="150">
+          <a class="project-card" href="project.html?id=4">
+            <img src="assets/proyectos/HewlettPackard.jpeg" class="img-fluid" alt="Hewlett Packard">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Hewlett Packard</h3>
+              <span>Cambio de cableado estructurado por nueva tecnología categoría 6
+- Instalación de nuevos racks</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="comercial" data-aos="fade-up" data-aos-delay="200">
+          <a class="project-card" href="project.html?id=5">
+            <img src="assets/proyectos/BahiaGrande.jpeg" class="img-fluid" alt="Bahía Grande - Nordelta">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Bahía Grande - Nordelta</h3>
+              <span>Diseño y proyecto de la nueva instalación eléctrica
+de las areas públicas.</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="residencial" data-aos="fade-up" data-aos-delay="250">
+          <a class="project-card" href="project.html?id=6">
+            <img src="assets/proyectos/BarrioCastaños.jpeg" class="img-fluid" alt="Barrio Castaños">
+            <div class="project-meta">
+              <h3 class="h5 mb-1">Barrio Castaños</h3>
+              <span>Proyecto de iluminación vial reemplazando
+tecnología convencional por LED.</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== FOOTER ENERGY SAPIENS ===== -->
+<footer class="footer-energy py-4">
+  <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-4">
+
+    <!-- Izquierda: Logo + contacto -->
+    <div class="d-flex align-items-center gap-3">
+      <img src="assets/logologo.png" alt="Energy Sapiens" width="90" height="auto">
+      <div class="footer-info">
+        <p class="mb-1">Buenos Aires, Argentina</p>
+        <p class="mb-0">
+          +54 9 11 5555-5555 / 
+          <a href="mailto:info@energysapiens.com">info@energysapiens.com</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Derecha: Redes -->
+<div class="social-card">
+        <a href="https://www.instagram.com/energysapiens/" class="socialContainer containerOne"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/energysapiens/" class="socialContainer containerThree"><i class="bi bi-linkedin"></i></a>
+        
+        <a href="#" class="socialContainer containerTwo"><i class="bi bi-envelope"></i></a>
+      </div>
+  </div>
+  </div>
+</footer>
+
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+
+
+
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+
+  const buttons = document.querySelectorAll("[data-filter]");
+  const items = document.querySelectorAll(".project-item");
+  const grid = document.getElementById("gridProjects");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      buttons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      const filter = btn.getAttribute("data-filter");
+
+      grid.classList.add("is-filtering");
+
+      items.forEach(item => {
+        const match = filter === "all" || item.dataset.category === filter;
+        if (match) {
+          item.classList.remove("fade-out");
+          item.classList.add("fade-in");
+          item.style.pointerEvents = "auto";
+        } else {
+          item.classList.remove("fade-in");
+          item.classList.add("fade-out");
+          item.style.pointerEvents = "none";
+        }
+      });
+
+      // quitamos el bloqueo tras animar
+      setTimeout(() => grid.classList.remove("is-filtering"), 400);
+    });
+  });
+});
+</script>
+
+
+
+</body>
+</html>
