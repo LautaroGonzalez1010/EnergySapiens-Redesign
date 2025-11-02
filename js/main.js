@@ -243,4 +243,27 @@ document.querySelectorAll(".faq-question").forEach((btn) => {
 
 
 
-  
+  // ===== Animación automática en mobile/tablet =====
+document.addEventListener("DOMContentLoaded", () => {
+  // Solo activar en pantallas pequeñas
+  if (window.innerWidth <= 991) {
+    const cards = document.querySelectorAll(".card-service");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          } else {
+            entry.target.classList.remove("active");
+          }
+        });
+      },
+      { threshold: 0.3 } // se activa cuando el 30% de la card es visible
+    );
+
+    cards.forEach((card) => observer.observe(card));
+  }
+});
+
+

@@ -254,6 +254,26 @@ section{padding-block:6rem}
 }
 
 
+/* ===== Efecto activo en mobile (igual que hover) ===== */
+@media (max-width: 991px) {
+  .card-service.active {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  }
+  .card-service.active::before {
+    width: 100%;
+  }
+  .card-service.active::after {
+    opacity: 1;
+  }
+  .card-service.active i {
+    transform: rotate(8deg) scale(1.15);
+    filter: drop-shadow(0 0 8px rgba(246,139,31,0.4));
+  }
+  .card-service.active h3 {
+    color: var(--orange);
+  }
+}
 
 
 
@@ -1017,6 +1037,9 @@ section{padding-block:6rem}
   0% { background-position: 0% 50%; }
   100% { background-position: 100% 50%; }
 }
+
+
+
 
 
 /* =========================================================
