@@ -1039,6 +1039,17 @@ section{padding-block:6rem}
 }
 
 
+@supports (-webkit-touch-callout: none) {
+  .card-service i {
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    -webkit-text-fill-color: var(--green) !important;
+    color: var(--green) !important;
+  }
+  .card-service:hover i {
+    color: var(--orange) !important;
+  }
+}
 
 
 
